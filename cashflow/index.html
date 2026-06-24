@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>cashflow managemnet </title>
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+
+    
+   <div class="sidebar">
+     <div class="menu dashboard" id="dashboard">Dashboard</div>
+     <div class="menu incomes" id="incomes">Incomes</div>
+     <div class="menu spendings" id="spendings">Spendings</div>
+     <div class="menu settings" id="settings">Settings</div>
+  </div> 
+
+   <div class="main-dashboard"id="main-dashboard">
+        <div class="user-title"id>
+         <p>Ayub Nurdiansah</p>
+
+        </div>
+
+        <div class="month-dashboard">
+            <p>januari</p>
+           <div class="triangle"></div>
+        </div>    
+           <div class="dropdown-months">
+            <ul>
+                 <li><a href="">februari</a></li>
+                 <li><a href="">maret</a></li>
+                 <li><a href="">april</a></li>
+                 <li><a href="">mei</a></li>
+                 <li><a href="">juni</a></li>
+                 <li><a href="">juli</a></li>
+                 <li><a href="">agustus</a></li>
+                 <li><a href="">september</a></li>
+                 <li><a href="">oktober</a></li>
+                 <li><a href="">november</a></li>
+                 <li><a href="">desember</a></li>
+                 
+
+
+            </ul>
+           </div>
+
+            <div class="container">
+                </div>
+
+                <div class="box">
+                <h3>Pemasukan</h3>
+                <h2 id="income">Rp0</h2>
+
+            </div>
+
+        <div class="box">
+            <h3>Pengeluaran</h3>
+            <h2 id="expense">Rp0</h2>
+
+        </div>
+
+        <div class="box">
+            <h3>saldo</h3>
+            <h2 id="balance">Rp0</h2>
+
+        </div>
+         
+
+        <div class="table-1">
+
+            <h3>Tambah Transaksi</h3>
+            <input type="text" id="nama" placeholder="Nama Transaksi">
+            <input type="number" id="jumlah" placeholder="Nominal">
+            <select id="jenis">
+            <option value="Pemasukan">Pemasukan</option>
+            <option value="Pengeluaran">Pengeluaran</option>
+            </select>
+            <button onclick="tambahTransaksi()">Simpan</button>
+        </div>
+
+        <div class="card">
+         <canvas id="grafik"></canvas>
+        </div> 
+
+          
+
+         <div class="white-large-box incomes-progress">
+         </div>
+
+         <div class="white-large-box spendings-progress">
+         </div>
+
+       
+
+         </div>
+
+    </div>
+   
+
+
+ <script src="script.js"></script> 
+</body>
+</html>

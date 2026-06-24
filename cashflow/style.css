@@ -1,0 +1,198 @@
+*{
+    margin: 0;
+    padding: 0; 
+     
+
+}
+.sidebar {
+    position: relative;
+    background: #865CFF;
+    color: white;
+    width: 200px;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: 15px;
+    
+
+}
+.menu {
+margin: 10px 0px 0px 25px;
+width: 100px;
+height: 30px;
+padding: 10px 0px 0px 50px;
+background-color: #865CFF;
+color: white;
+border-radius: 10px 0px 0px 10px;
+}
+.dashboard{
+    margin-top: 150px;
+}
+
+
+.main-dashboard{
+    position: relative;
+    margin: -695px 0px 0px 200px;
+    width: 85vw;
+    height: 100vh;
+    background-color: white;
+    overflow:hidden ;
+}
+.user-title{
+    position: absolute;
+    color:#707070;
+    margin-top: 20px;
+    margin-bottom:-20px;
+    margin-left: 10px   ;
+
+}
+.user-title p{
+    font-size: 20px;
+}
+
+.month-dashboard{
+    position:absolute;
+    color: #707070;
+    margin-top: 35px;
+    margin-left: 10px;
+
+}
+.month-dashboard{
+    font-size:20px;
+}
+.triangle{
+    position:absolute;
+    margin: -11px 0px 0px 70px;
+    width: 0;
+    height: 0;
+    border-left:7px solid transparent;
+    border-right:7px solid transparent;
+    border-top:10px solid #555;
+
+}
+.dropdown-months{
+    position:absolute;
+    display: none ;
+    margin-top:50px;
+    margin-left: 40px;
+    margin-bottom:70px;
+    width: fit-content;
+    height: fit-content;
+}
+.dropdown-months ul li{
+    text-align: center;
+    margin: 1px;
+    font-size: 15px;
+}
+.dropdown-months ul li a{
+    text-decoration: none;
+    color: #707070;
+}
+.dropdown-months a:hover{
+    color: #865cff; 
+}
+.dropdown-months li::marker{
+color: white;
+}
+.month-dashboard:hover + .dropdown-months {
+    display: block;
+}
+.dropdown-months:hover{
+    display: block;
+}
+
+.body{
+    font-family:Arial;
+    background:white;
+    margin:0;
+    padding:30px;
+}
+
+.container{
+    max-width:900px;
+    margin:auto;
+}
+
+.card{
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    margin-bottom:20px;
+    box-shadow:0 0 10px rgba(0,0,0,.1);
+    margin-top: 50px;
+    margin-right:30px;
+    margin-left: 0px;
+    margin-bottom:0px;
+    
+}
+.table-1{
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    margin-bottom:20px;
+    box-shadow:0 0 10px rgba(0,0,0,.1);
+    margin:20px 0px 0px 20px ;
+
+}
+
+input,select{
+    width:100%;
+    padding:10px;
+    margin-top:10px;
+}
+
+button{
+    margin-top:15px;
+    width:100%;
+    padding:12px;
+    background:#865CFF;
+    color:white;
+    border:none;
+    cursor:pointer;
+    border-radius:5px;
+}
+
+button:hover{
+    background:#865CFF;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+table th,table td{
+    border:1px solid #ddd;
+    padding:10px;
+    text-align:center;
+}
+
+.success{
+    color:green;
+}
+
+.failed {
+    color:red;
+}
+
+.summary{
+    display:flex;
+    justify-content:space-between;
+    margin-bottom:20px;
+    
+}
+
+.box{
+    width:30%;
+    background:white;
+    padding:20px;
+    text-align:center;
+    border-radius:10px;
+    box-shadow:0 0 25px rgba(0,0,0,.1);
+    margin-top:10px;
+    margin-bottom: 0px;
+    margin-left:850px;
+    margin-right:20;
+}
+
